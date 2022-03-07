@@ -1,4 +1,4 @@
-#Monday
+# Monday
 
 James - This weekend I got some R and R. Today I will work on p-3, and prepare for 1 on 1. 
 
